@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* "Mr. World" Premium Dark Theme by Default */
+    --background: 224 71% 4%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 262 83% 58%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 33% 17%;
+    --background: 260 50% 10%;
+    /* Deep Space Indigo */
+    --foreground: 0 0% 100%;
+
+    --card: 260 40% 15%;
+    /* Glassy Dark */
+    --card-foreground: 0 0% 100%;
+
+    --popover: 260 40% 15%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 270 100% 60%;
+    /* Neon Violet */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 180 100% 50%;
+    /* Cyan Glow */
+    --secondary-foreground: 260 50% 10%;
+
+    --muted: 260 30% 20%;
+    --muted-foreground: 260 20% 70%;
+
+    --accent: 270 100% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 100% 60%;
+    /* Neon Red */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 260 30% 30%;
+    --input: 260 30% 20%;
+    --ring: 270 100% 60%;
+
+    --radius: 1rem;
+
+    /* Custom Futuristic Variables */
+    --neon-blue: #00f3ff;
+    --neon-purple: #bc13fe;
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-bg: rgba(20, 10, 40, 0.6);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    background-image:
+      radial-gradient(circle at 15% 50%, rgba(188, 19, 254, 0.15), transparent 25%),
+      radial-gradient(circle at 85% 30%, rgba(0, 243, 255, 0.15), transparent 25%);
+    background-attachment: fixed;
+  }
+}
+
+/* Glassmorphism Utilities */
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(124, 58, 237, 0.5);
+  }
+}
